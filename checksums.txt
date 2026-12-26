@@ -1,0 +1,10 @@
+# SHA-512 of every smartctl binary that Sentinowl has shipped since smartmontools 7.5. A binary stays in use
+# until the next one listed for the same platform.
+#
+# <sha512>  <platform>  <first Sentinowl version>  <description>
+f6340936494603472691e67a7d68c712294387c9d2fb58c55b0780a553cbe85ce24a8c5171f6e1f5f5a094a0d9d3faeace3c4cb5380f5da5e2bada5d09509db0  windows  0.7.1  official 7.5 binary
+9d1a55ee75a21e527d711a1875d35a8ea6a8d15fd12670903b845e98bff41304cd5309675f9af2585560d77b0d6564cc958d40910c6b57de5b7ea0da6535714d  windows  0.14.6  7.5 with support for Intel RST, built from this repo
+a4a7b51e902c06476bd770f6443dc087f08fb0f6df46e36d0429a5f8d83ce4fd087b920e9030f64c62fffa135cd7f266558dd416496e46a186d2f8d1a81a312f  linux  0.9.4  7.5, built from this repo
+cf2135dce9d2c3ba1952e6cad9276342ef7c87f39fab5424d37f1da8bbb0d0198b5d5a9af61df2007452a3619570d4f149488a1b36d215d2e9791638ca1da4cb  macos-arm64  0.7.1  Homebrew bottle of 7.5, with Homebrew's signature
+7d4e6fe8019a6f7ed9bee597d22d58185ed255e4307a5d337f6cc9fd9cdd03b9bf5e83487596eaf5740846f09a10d0db3c40988bbb67b17a763312e9401126d2  macos-arm64  0.7.1  Homebrew bottle of 7.5, without any signature
+fd237faed71076d22ce853859986006abca837c65fc8742000710a7a67020b1a4969f2d245bb8ec6c288abedfd0c06afeb7d93e54015bae7fc087cc6c745bffa  macos-x86_64  0.7.1  Homebrew bottle of 7.5, without any signature
